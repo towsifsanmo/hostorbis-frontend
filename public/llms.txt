@@ -1,0 +1,24 @@
+# HostOrbis
+
+> Fast and reliable web hosting, BDIX hosting, VPS, and domain registration provider in Bangladesh.
+
+## Core Services
+- [Home](https://hostorbis.com/)
+- [BDIX Hosting](https://hostorbis.com/bdix-hosting)
+- [BDIX VPS](https://hostorbis.com/bdix-vps)
+- [BDIX Reseller Hosting](https://hostorbis.com/bdix-reseller)
+- [WordPress Hosting](https://hostorbis.com/wordpress-hosting)
+- [cPanel Hosting](https://hostorbis.com/cpanel)
+- [WooCommerce Hosting](https://hostorbis.com/woocommerce)
+- [Corporate Hosting](https://hostorbis.com/corporate-hosting)
+- [Student Hosting](https://hostorbis.com/student-hosting)
+- [Site Builder](https://hostorbis.com/site-builder)
+- [Domain Registration](https://hostorbis.com/domain-registration)
+- [.BD Domain Registration](https://hostorbis.com/dot-bd-domain)
+- [.BD Domain Document Guidelines](https://hostorbis.com/dot-bd-documents)
+- [Special Offers & Promotions](https://hostorbis.com/offers)
+
+## Company & Support
+- [About HostOrbis](https://hostorbis.com/about)
+- [Blogs](https://hostorbis.com/blogs)
+- [Contact Support](https://hostorbis.com/contact)

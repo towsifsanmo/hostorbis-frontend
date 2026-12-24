@@ -1,0 +1,11 @@
+.hero-bg-container {
+    background-image: url("/background/herolight.png");
+    background-position: top center;
+}
+
+@media (prefers-color-scheme: dark) {
+    .hero-bg-container {
+        background-image: url("/background/herodark.jpg");
+        background-position: top center;
+    }
+}

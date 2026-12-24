@@ -1,0 +1,9 @@
+.footer-background-container {
+    background-image: url("/layout/footer-bg-light.png");
+}
+
+@media (prefers-color-scheme: dark) {
+    .footer-background-container {
+        background-image: url("/layout/footer-bg-dark.png");
+    }
+}

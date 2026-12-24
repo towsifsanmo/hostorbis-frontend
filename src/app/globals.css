@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-3xl: 112rem;
+  --breakpoint-xs: 25rem;
+  --breakpoint-sm: 34.375rem;
+}
+
+:root {
+  /* Background Colors */
+  --background: #f4f1fd;
+  --background-secondary: #f8fafc;
+
+  /* Text Colors */
+  --foreground: #03063A;
+  --foreground-secondary: #3B3D5F;
+
+  /* Brand Colors */
+  --primary: #1355f4;
+
+
+
+  /* Border */
+  --border: #dedede;
+
+  /* Card */
+  --card: #ffffff;
+  --card-foreground: #171717;
+}
+
+@theme inline {
+  /* Background */
+  --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+
+  /* Foreground */
+  --color-foreground: var(--foreground);
+  --color-foreground-secondary: var(--foreground-secondary);
+
+  /* Primary */
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+
+  /* Secondary */
+  --color-secondary: var(--secondary);
+  --color-secondary-hover: var(--secondary-hover);
+
+  /* Border */
+  --color-border: var(--border);
+
+  /* Card */
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  /* Fonts */
+  --font-sans: var(--font-urbanist);
+  --font-mono: var(--font-mono);
+  --font-kameron: var(--font-kameron);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Background */
+    --background: #11101F;
+    --background-secondary: #181831;
+
+    /* Text */
+    --foreground: #B0B7DF;
+    --foreground-secondary: #969AD7;
+
+    /* Brand */
+    --primary: #1355f4;
+
+    /* Border */
+    --border: #262626;
+
+    /* Card */
+    --card: #171717;
+    --card-foreground: #f5f5f5;
+  }
+}
+
+html {
+  scroll-behavior: smooth !important;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hide global layout header and footer on 404 Not Found page */
+body:has([data-not-found-page]) > header,
+body:has([data-not-found-page]) > footer,
+body.not-found-active > header,
+body.not-found-active > footer,
+body:has([data-not-found-page]) .footer-background-container,
+body.not-found-active .footer-background-container {
+  display: none !important;
+}
+
+.urbanist {
+  font-family: var(--font-urbanist);
+}
+
+.inter {
+  font-family: var(--font-inter);
+}
+
+.kameron {
+  font-family: var(--font-kameron);
+}
+
+
+/* for review sections */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 75s linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 75s linear infinite;
+}
+
+.animate-marquee-left:hover,
+.animate-marquee-right:hover {
+  animation-play-state: paused;
+}
+
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+
+/* for items page logos  */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 15s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Sequential Domain Search Results Entrance Animation */
+@keyframes resultItemEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-result-entrance {
+  opacity: 0;
+  animation: resultItemEntrance 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-result-entrance {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out forwards;
+}
